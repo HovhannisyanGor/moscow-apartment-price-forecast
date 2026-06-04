@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+selenium
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+streamlit
+jupyter
+python-dotenv
+cianparser
