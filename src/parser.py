@@ -36,7 +36,7 @@ def run_parser(end_page=5):
     df = pd.DataFrame(all_data)
 
     os.makedirs('data/raw', exist_ok=True)
-    output_path = 'data/raw/cian_raw.csv'
+    output_path = 'data/raw/moscow_raw.csv'
     df.to_csv(output_path, index=False, encoding='utf-8-sig')
 
     print(f'\nReady! Total: {len(df)} announcements.')
